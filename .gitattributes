@@ -1,0 +1,4 @@
+# The portal UI is an embedded asset served by the Go binary, not the
+# project language. Exclude it from GitHub language statistics so the
+# repository is classified by its Go source.
+internal/web/assets/index.html linguist-vendored
